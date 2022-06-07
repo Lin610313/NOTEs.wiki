@@ -7,11 +7,9 @@ find是利用檔名和檔案屬性，來找檔案的，grep是對檔案內容逐
 
 ## CentOS Linux mount exfat 格式硬碟
 ```
-<html>
-<body>
-<!--StartFragment--><p style="margin: 0px 0px 1em; padding: 0px; color: rgb(51, 51, 51); font-family: arial; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 1px; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">如果出現以下錯誤訊息</p>
-
-# mount /dev/sdc1 /mnt/usb/ mount: unknown filesystem type 'exfat'
+# mount /dev/sdc1 /mnt/usb/ mount: 
+unknown filesystem type 'exfat'
+```
 ```
 如果出現以下錯誤訊息
 
@@ -63,6 +61,7 @@ mount-t vfat/dev/sdb/media
 One our user can belong to many groups.
 wheel (this user can change to super user)
 ```
+
 ![51](https://github.com/Lin610313/NOTEs/blob/main/51.jpg)
 
 ![52](https://github.com/Lin610313/NOTEs/blob/main/52.jpg)
@@ -77,6 +76,7 @@ system account (nologin)  , user account (bash)
 ```
 
 ![53](https://github.com/Lin610313/NOTEs/blob/main/53.jpg)
+
 
 ```
 DevOps (Development + Operations)
