@@ -26,5 +26,6 @@ cat httpd.conf | grep -v "^$" | grep -v "^#"
 w: write  q:quit   wq:write and quit   q!:quit and give up modified things
 ```
 ![42](https://github.com/Lin610313/NOTEs/blob/main/42.jpg)
-![43](https://github.com/Lin610313/NOTEs/blob/main/43.jpg)
+![43](https://github.com/Lin610313/NOTEs/blob/main/43.png)
+
 ![44](https://github.com/Lin610313/NOTEs/blob/main/44.jpg)
